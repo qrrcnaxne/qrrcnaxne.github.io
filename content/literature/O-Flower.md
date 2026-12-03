@@ -21,5 +21,5 @@ You touched a sliver of my soul, \
 It belongs to you now, 
 
 I will let you go, \
-Because I'm not a flower, z\
+Because I'm not a flower, \
 Come to claim me, if you want. 
