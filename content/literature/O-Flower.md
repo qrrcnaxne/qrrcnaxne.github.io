@@ -9,16 +9,17 @@ I love you so much.
 No you don't, \
 You love my color, my scent, \
 I will die if you pluck me, \
-There will be no color, no scent, 
+There will be no color, no scent. 
 
 O little flower, \
 It's your color, your scent, \
 The way you bloom, \
-The way you dance, 
+The way you dance. 
 
 O little flower, \
 You touched a sliver of my soul, \
-It belongs to you now, 
+It belongs to you now.
 
+O little flower, \
 I will let you go, \
 Because I'm not a flower. 
