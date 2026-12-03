@@ -2,7 +2,6 @@
 title = 'O Flower'
 date = '2026-12-03T21:12:39+05:30'
 tags = ["poetry"]
-draft = true
 +++
 O little flower, \
 I love you so much.
@@ -22,5 +21,5 @@ You touched a sliver of my soul, \
 It belongs to you now, 
 
 I will let you go, \
-Because I'm not a flower, \
+Because I'm not a flower, z\
 Come to claim me, if you want. 
